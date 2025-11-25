@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.3.0/font/bootstrap-icons.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="room">
+        <div class="wall wall-z">
+            <div class="gharniz_z"></div>
+            <div class="left-little-side-block"></div>
+            <div class="block-z"></div>
+            <div class="back_tv">
+                <div class="niche"></div>
+                <div class="tv" id="telev">
+                    <div class="tv-power-block"></div>
+                    <figure>
+                        <img src="img/power-button-svgrepo-com.svg" alt="" onclick="power()">
+                    </figure>
+                    <div class="right-block-tv"></div>
+                    <div class="bottom-block-tv"></div>
+                </div>
+                <!-- right speaker -->
+                <div class="right-speaker">
+                    <figure>
+                        <img src="img/1364642258.svg" alt="">
+                    </figure>
+                    <figure>
+                        <img src="img/1364642258.svg" alt="">
+                    </figure>
+                    <figure>
+                        <img src="img/1364642258.svg" alt="">
+                    </figure>
+                </div>
+                <!-- left speaker -->
+                <div class="left-speaker">
+                    <figure>
+                        <img src="img/1364642258.svg" alt="">
+                    </figure>
+                    <figure>
+                        <img src="img/1364642258.svg" alt="">
+                    </figure>
+                    <figure>
+                        <img src="img/1364642258.svg" alt="">
+                    </figure>
+                </div>
+            </div>
+        </div>
+        <div class="wall wall-b">
+            <div class="desk">
+                <div class="desk-leg-l"></div>
+                <div class="desk-leg-r"></div>
+                <div class="desk-leg-b"></div>
+            </div>
+            <div class="bottom-block"></div>
+            <div class="left-bottom-block"></div>
+            <div class="left-bottom-block-top"></div>
+            <div class="bottom-block-top"></div>
+        </div>
+        <div class="wall wall-r">
+            <div class="gharniz_r"></div>
+            <div class="right-side-block"></div>
+            <div class="right-little-side-block"></div>
+            <div class="door_chart">
+                <div class="door">
+                    <div class="handle"></div>
+                </div>
+                <div class="door-left-block"></div>
+                <div class="door-right-block"></div>
+                <div class="door-top-block"></div>
+                <div class="door-bottom-block"></div>
+            </div>
+            <div class="banner_1"></div>
+            <div class="banner_2"></div>
+        </div>
+    </div>
+</body>
+
+<script>
+    function power() {
+        document.getElementById('telev').style.backgroundImage = "url('img/lucas-hood.gif')"
+    }
+</script>
+
+</html>
